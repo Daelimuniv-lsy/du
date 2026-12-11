@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기 아케이드",
+  "description": "외부 API와 로그인 없이 단일 index.html로 즐기는 30초 두더지 잡기 게임 및 Top 3 브라우저 랭킹",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
